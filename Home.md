@@ -22,8 +22,9 @@
    `sudo snap install j-nordvpn-manager`  (Assuming snap is installed)
 
    This will install the application with all required prerequisites (Java) **into a sandbox where it is separated from other applications**: Each Snap restricts the execution of commands outside of their own sandbox. This means, JNordVPN Manager can not execute `nordvpn` commands. The created Desktop Icon (or the terminal command `j-nordvpn-manager`) will run JNordVPN Manager in "Installer" mode (the from snap created desktop file has the extension 'install'), which should be executed at least once after the first installation: The Installer generates a [desktop file](https://github.com/com-mr-apps/JNordVPNManager/blob/main/snap/local/JNordVpnManager_Java.desktop) to allow you to run the application outside of the limitations of the Snap sandbox.
+   ![image](https://github.com/user-attachments/assets/4c01cd97-23d3-40fc-b853-73f9ac8520c9)
    
-   The desktop file executes the command:
+   The generated desktop file executes the command:
 
     `/snap/j-nordvpn-manager/current/bin/java -jar /snap/j-nordvpn-manager/current/JNordVpnManager-current.jar`
 
