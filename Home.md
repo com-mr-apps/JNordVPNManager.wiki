@@ -39,3 +39,6 @@ The default locations for locally stored data are:
   * Application User Preferences
 * /temp
   * temporary world map data
+
+## Known Problems / Issues
+### In rare cases the application hangs caused by synchronization/update of the world map. This issue is under investigation. If the application stops to respond, it must be terminated with the `kill` command.
