@@ -1,0 +1,40 @@
+# Welcome to JNordVPN Manager Documentation
+
+**Introducing JNordVPN Manager - a user-friendly, open-source graphical interface for managing NordVPN connections on Linux. This application simplifies VPN administration with features like a server/city list grouped by countries with filter functionality (by name, region or legacy group), connection management (login, logout, connect, disconnect, reconnect, pause), NordVPN Settings management and a world map showing all servers and the active one. Recent connections are also stored for easy reconnection by a single click.**
+
+![JNordVPNManager_expanded](https://github.com/user-attachments/assets/8c96506f-2418-4d45-8da1-105dc57ad78d)
+
+## The application can be run (installed) in two ways:
+1. Manually
+
+   By copying the jar file in a local directory and simply execute the command:
+
+   `[path to java]/java -jar [path to jar]/JNordVPNManager_[version].jar`
+
+   Prereq: _Java 11 (or higher) must be installed on the computer._
+
+2. SNAP Installation
+
+   [![JNordVPNManager](https://snapcraft.io/j-nordvpn-manager/badge.svg)](https://snapcraft.io/j-nordvpn-manager) (See [Snapcraft Homepage](https://snapcraft.io) for more information)
+
+   With SNAP you can download, install, and keep JNordVPNManager up to date automatically. The terminal command line to install snap is:
+
+   `sudo snap install j-nordvpn-manager`  (Assuming snap is installed)
+
+   This will install the application with all required prerequisites (Java) **into a sandbox where it is separated from other applications**: Each Snap restricts the execution of commands outside of their own sandbox. This means, JNordVPN Manager can not execute `nordvpn` commands. The created Desktop Icon (or the terminal command `j-nordvpn-manager`) will run JNordVPN Manager in "Installer" mode (the from snap created desktop file has the extension 'install'), which should be executed at least once after the first installation: The Installer generates a [desktop file](https://github.com/com-mr-apps/JNordVPNManager/blob/main/snap/local/JNordVpnManager_Java.desktop) to allow you to run the application outside of the limitations of the Snap sandbox.
+   
+   The desktop file executes the command:
+
+    `/snap/j-nordvpn-manager/current/bin/java -jar /snap/j-nordvpn-manager/current/JNordVpnManager-current.jar`
+
+   ... which can be also executed manually after the snap installation.
+
+## Local Application Data
+The default locations for locally stored data are:
+* ~/.local/share/JNordVpnManager (Default application _home_ directory)
+  * Log file [JNordVpnManager.log] - if logging is activated
+  * Intermediate storage for server locations data [locations.dat] 
+* ~/.java/.userPrefs/com/mr/apps/JNordVpnManager
+  * Application User Preferences
+* /temp
+  * temporary world map data
