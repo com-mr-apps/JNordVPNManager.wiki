@@ -8,6 +8,6 @@
 
 ### [Local Application Data](https://github.com/com-mr-apps/JNordVPNManager/wiki#local-application-data)
 
-### [Application Setup Tips}(https://github.com/com-mr-apps/JNordVPNManager/wiki#application-setup-tips)
+### [Application Setup Tips](https://github.com/com-mr-apps/JNordVPNManager/wiki#application-setup-tips)
 
 ### [Known Problems/Issues](https://github.com/com-mr-apps/JNordVPNManager/wiki#known-problems--issues)
