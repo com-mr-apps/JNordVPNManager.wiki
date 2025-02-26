@@ -40,5 +40,12 @@ The default locations for locally stored data are:
 * /temp
   * temporary world map data
 
+## Application Setup Tipps
+* ![image](https://github.com/user-attachments/assets/03c20bf2-9cdb-4033-9f42-3b71b7d72aa6) ![image](https://github.com/user-attachments/assets/0ae565ce-a583-4c38-815d-ff4b6106a199)
+
+   With the application preference `Auto Update Server Data on Program Start` a time interval (in days) can be set, where on launch time the local stored list of available NordVPN servers is automatically updated from NordVPN. Default value is "0", which means that automatic update is disabled. Set to "1" means, the list is updated once per day. Additional, the list can be updated any time manually by pressing the button `Refresh List from NordVPN server` under the server list tree. Dependent on the speed of internet, a download requires ca. 5..10 seconds which will slow down the launch time of the application.
+
 ## Known Problems / Issues
+* Issues can be reported [here (GitHub Issues)](https://github.com/com-mr-apps/JNordVPNManager/issues)
+* First launch of the application needs additional time for initialization and downloading the server information from NordVPN. See "Application Setup Tipps" to find a personal balance between performance and data updating for future launches.
 * In rare cases the application hangs caused by synchronization/update of the world map. This issue is under investigation. If the application stops to respond, it must be terminated with the `kill` command.
