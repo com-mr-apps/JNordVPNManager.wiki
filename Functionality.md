@@ -1,6 +1,5 @@
-|Functionality|||Basis Edition|Supporter Edition|Tool Bar Command||
+|Functionality|||Basis Edition|Supporter Edition|Tool Bar Cmd||
 |-|-|-|:-:|:-:|:-:|-|
-||||||||
 |nordvpn commands|||||||
 ||version||x|x||Shows the nordvpnd daemon version|
 ||--version||x|x||Shows the nordvpn command version|
@@ -64,6 +63,7 @@
 |||Region|x|x||..by region|
 |||Legacy Group|x|x||..by legacy group|
 |||Text|x|x||..by a text (min. 3 letters) / Magnifier Icon Tool Tip shows current Filter settings|
+|||_internal_||||… additional internal: _Technology/Protocol and virtual server setting_|
 ||connect||||||
 |||by country|x|x||Select the country tree node (`nordvpn connect [arguments country]`)|
 |||by city|x|x||Select the city tree node (`nordvpn connect [arguments city]`)|
@@ -95,7 +95,7 @@
 ||||||||
 |GUI Menu File|||||||
 || Preferences|||||Application User Preferences|
-|||NordVPN Account Expiration Warning|x|x|x|Warning [n] Days before the NordVPN Accopunt expires  |
+|||NordVPN Account Expiration Warning|x|x||Warning [n] Days before the NordVPN Accopunt expires  |
 |||Auto Connect on Application Start|x|x|x|If disconnected, connects to the last server when the application starts|
 |||Auto Disconnect on Application End|x|x|x|Disconnects from VPN when Application is closed|
 |||Auto Update Server List|x|x| |Automatic update of the Server List every [n] days|
@@ -108,7 +108,7 @@
 |||Write Log file|x|x||Option to write a log file|
 |||Open Console on Program Start|x|x||Option to open the console window on program start|
 |||Console Settings|x|x||Options to define the detail of tracing/logging output|
-||Exit||x|x||Exit the program|
+||Exit|||||Exit the program|
 ||||||||
 |GUI Menu NordVPN||||||_Menu to access NordVPN Account/Status information and edit Settings_|
 ||Edit Settings|||||Edit NordVPN settings (`nordvpn set …`)|
@@ -130,4 +130,3 @@
 ||About JNordVPN Manager||x|x||Show the `About` dialog|
 ||What’s New||x|x||Show the `What’s New` dialog|
 ||System Info||x|x||Show the `System Info` dialog|
-||
