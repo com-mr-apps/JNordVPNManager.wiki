@@ -12,4 +12,4 @@
 
 ### [Known Problems/Issues](https://github.com/com-mr-apps/JNordVPNManager/wiki#known-problems--issues)
 
-### [Functionality](https://github.com/com-mr-apps/JNordVPNManager/wiki/Functionality)
+## [Functionality](https://github.com/com-mr-apps/JNordVPNManager/wiki/Functionality)
