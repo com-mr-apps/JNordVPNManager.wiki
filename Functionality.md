@@ -40,7 +40,7 @@
 |||virtual-location|x|x|x|Enables or disables access to virtual locations|
 ||settings||x|x||Shows current settings|
 ||status||x|x||Shows connection status|
-||allowlist|||||Adds or removes an option from the allowlist|
+||allowlist|||x||Adds or removes an option from the allowlist|
 ||meshnet|||||Meshnet is a way to safely access other devices...|
 ||fileshare|||||Transfer files of any size between Meshnet peers securely and privately|
 ||||||||
@@ -117,7 +117,13 @@
 |||Import|x|x||Import NordVPN Settings from a file|
 |||Export|x|x||Export NordVPN Settings to a file|
 |||Reset all|x|x||Reset Settings to NordVPN Defaults (nordvpn set defaults)|
-||||||||
+||Edit Allowlist|||||_Menu to manage NordVPN allowlist Settings_|
+|||Add Port(s)||x||`nordvpn allowlist add ports 12345 12355 protocol TCP`|
+|||Remove Port(s)||x||`nordvpn allowlist remove ports 12345 12355 protocol TCP`|
+|||Add Subnet||x||`nordvpn allowlist add subnet 127.0.0.1/24`|
+|||Remove Subnet||x||`nordvpn allowlist remove subnet 127.0.0.1/24`|
+|||Remove All||x||`nordvpn allowlist remove all`|
+|||||
 |GUI Menu Connect||||||_Menu for NordVPN Server connection_|
 ||Recent Server List||x|x||Show list of Recent servers for fast connection with specific settings|
 ||VPN Reconnect||x|x||Execute command `nordvpn connect [current server arguments]`|
