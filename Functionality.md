@@ -111,7 +111,7 @@
 ||Exit|||||Exit the program|
 ||||||||
 |GUI Menu NordVPN||||||_Menu to access NordVPN Account/Status information and edit Settings_|
-||Edit Settings|||||Edit NordVPN settings (`nordvpn set …`)|
+||Edit Settings||x|x||Edit NordVPN settings (`nordvpn set …`)|
 |||Save User Defaults|x|x||Save NordVPN User Defaults in Application Settings|
 |||Load User Defaults|x|x||Load NordVPN User Defaults from Application Settings|
 |||Import|x|x||Import NordVPN Settings from a file|
