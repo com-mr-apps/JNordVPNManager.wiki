@@ -1,5 +1,8 @@
 # NordVPN Functionality Allow List
 Available since v2025.3.2 as Add-On (Supporter Edition)
+
+Application Menu: `NordVPN -> Edit AllowList`
+
 ## Supported NordVPN commands:
 #### Ports add:
 * `nordvpn allowlist add port `_portNb_` protocol [TCP|UDP]`
