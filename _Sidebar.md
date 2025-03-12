@@ -9,3 +9,4 @@
 * [Known Problems/Issues](https://github.com/com-mr-apps/JNordVPNManager/wiki#known-problems--issues)
 
 ## [Functionality](https://github.com/com-mr-apps/JNordVPNManager/wiki/Functionality)
+* [Allowlist](https://github.com/com-mr-apps/JNordVPNManager/wiki/Allow-List--%E2%80%90-Whitelist)
