@@ -40,7 +40,7 @@
 |||virtual-location|x|x|x|Enables or disables access to virtual locations|
 ||settings||x|x||Shows current settings|
 ||status||x|x||Shows connection status|
-||allowlist|||x||Adds or removes an option from the allowlist|
+||[allowlist](https://github.com/com-mr-apps/JNordVPNManager/wiki/Allow-List--%E2%80%90-Whitelist)|||x||Adds or removes an option from the allowlist|
 ||meshnet|||||Meshnet is a way to safely access other devices...|
 ||fileshare|||||Transfer files of any size between Meshnet peers securely and privately|
 ||||||||
