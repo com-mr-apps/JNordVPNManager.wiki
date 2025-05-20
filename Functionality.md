@@ -5,9 +5,10 @@
 ||--version||x|x||Shows the nordvpn command version|
 ||account||x|x||Shows account information|
 ||connect||x|x||Connects you to VPN|
-|||Quick Connect|x|x||Connects you to the nearest VPN Server|
+|||Quick Connect|x|x|x|Connects you to the nearest VPN Server|
 |||Connect to city|x|x||Connects you to a city|
 |||Connect to country|x|x||Connects you to country|
+|||Connect to region|x|x||Connects you to a region|
 |||Reconnect|x|x|x|Does a Reconnect with current settings|
 |||Pause Connection Timer|x|x|x|Pauses a connection for a defined time|
 |||Reconnect Connection Timer||x|x|Reconnect to the current location (city/country) at a defined time|
@@ -33,8 +34,8 @@
 |||notify|x|x||Enables or disables notifications|
 |||tray|x|x||Enables or disables the NordVPN icon in the system tray|
 |||obfuscate|x|x|x|Enables or disables obfuscation|
-|||protocol|x|x||Sets the protocol|
-|||technology|x|x||Sets the technology|
+|||protocol|x|x|x|Sets the protocol|
+|||technology|x|x|x|Sets the technology|
 |||meshnet|x|x||Enables or disables Meshnet on this device|
 |||lan-discovery|x|x||Access printers, TVs, and other devices on your local network|
 |||virtual-location|x|x|x|Enables or disables access to virtual locations|
