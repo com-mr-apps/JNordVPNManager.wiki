@@ -13,8 +13,8 @@
 |||Pause Connection Timer|x|x|x|Pauses a connection for a defined time|
 |||Reconnect Connection Timer||x|x|Reconnect to the current location (city/country) at a defined time|
 ||disconnect||x|x|x|Disconnects you from VPN|
-||countries|||||Shows a list of countries where servers are available|
-||cities|||||Shows a list of cities where servers are available|
+||countries||_(1)_|_(1)_||Shows a list of countries where servers are available|
+||cities||_(1)_|_(1)_||Shows a list of cities where servers are available|
 ||groups|||||Shows a list of available server groups|
 ||login||x|x||Logs you in|
 ||logout||x|x||Logs you out|
@@ -45,7 +45,7 @@
 ||meshnet|||||Meshnet is a way to safely access other devices...|
 ||fileshare|||||Transfer files of any size between Meshnet peers securely and privately|
 ||||||||
-|nordvpn Regions||||||_Region Filters (used for Quick Connect – connect w/o specific server)_|
+|nordvpn Regions||||||_Region Filters_|
 ||All Regions||x|x|||
 ||America||x|x||Command `nordvpn connect –group America`|
 ||Africa/Middle East/India||x|x||Command `nordvpn connect –group Africa_The_Middle_East_And_India`|
@@ -127,9 +127,9 @@
 |||||
 |GUI Menu Connect||||||_Menu for NordVPN Server connection_|
 ||Recent Server List||x|x||Show list of Recent servers for fast connection with specific settings|
-||VPN Reconnect||x|x||Execute command `nordvpn connect [current server arguments]`|
-||VPN Quick Connect||x|x||Execute command `nordvpn connect`|
-||VPN Disconnect||x|x||Execute command `nordvpn disconnect`|
+||VPN Reconnect||x|x|x|Execute command `nordvpn connect [current server arguments]`|
+||VPN Quick Connect||x|x|x|Execute command `nordvpn connect`|
+||VPN Disconnect||x|x|x|Execute command `nordvpn disconnect`|
 ||Login/Logout||x|x||Execute command `nordvpn login` / `nordvpn logout`|
 ||||||||
 |GUI Menu Info||||||_Menu for Application/System information_|
@@ -137,3 +137,5 @@
 ||About JNordVPN Manager||x|x||Show the `About` dialog|
 ||What’s New||x|x||Show the `What’s New` dialog|
 ||System Info||x|x||Show the `System Info` dialog|
+
+_(1) via Country/City Server Tree_
