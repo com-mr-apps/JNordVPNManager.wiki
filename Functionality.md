@@ -129,6 +129,7 @@
 ||Recent Server List||x|x||Show list of Recent servers for fast connection with specific settings|
 ||VPN Reconnect||x|x|x|Execute command `nordvpn connect [current server arguments]`|
 ||VPN Quick Connect||x|x|x|Execute command `nordvpn connect`|
+||VPN Region Connect||x|x||Execute command `nordvpn connect --group [region]`|
 ||VPN Disconnect||x|x|x|Execute command `nordvpn disconnect`|
 ||Login/Logout||x|x||Execute command `nordvpn login` / `nordvpn logout`|
 ||||||||
@@ -137,5 +138,8 @@
 ||About JNordVPN Manager||x|x||Show the `About` dialog|
 ||What’s New||x|x||Show the `What’s New` dialog|
 ||System Info||x|x||Show the `System Info` dialog|
+|GUI Menu Diagnostics||||||_Menu for Diagnostics_|
+||Speed Test||x|x||Start download connection Speed Test|
+||Check Log Files||x|x||Display NordVPN Deamon log files|
 
 _(1) via Country/City Server Tree_
