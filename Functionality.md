@@ -138,6 +138,7 @@
 ||About JNordVPN Manager||x|x||Show the `About` dialog|
 ||What’s New||x|x||Show the `What’s New` dialog|
 ||System Info||x|x||Show the `System Info` dialog|
+||||||||
 |GUI Menu Diagnostics||||||_Menu for Diagnostics_|
 ||Speed Test||x|x||Start download connection Speed Test|
 ||Check Log Files||x|x||Display NordVPN Deamon log files|
