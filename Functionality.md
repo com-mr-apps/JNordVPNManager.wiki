@@ -75,6 +75,7 @@
 ||Layer||||||
 |||available Servers|x|x||Display available servers (filtered by current filters)|
 |||current Server|x|x||Display current server|
+|||World Map Background|x|x||Display World Map (outline, color, grey)|
 ||Map Tool Bar|||||_Commands to switch the mode for map selection with mouse pointer_|
 |||Plain Cursor|x|x||switch back to plain cursor (no mouse action on map)|
 |||Zoom In|x|x||Click to `Zoom In` the map or select an area with mouse |
