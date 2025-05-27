@@ -68,6 +68,7 @@
 ||connect||||||
 |||by country|x|x||Select the country tree node (`nordvpn connect [arguments country]`)|
 |||by city|x|x||Select the city tree node (`nordvpn connect [arguments city]`)|
+|||by host||x||Select the host tree node (`nordvpn connect [arguments host]`)|
 ||Refresh List|||||Download current Server Data from NordVPN Server|
 ||||||||
 |GUI World Map|||||||
