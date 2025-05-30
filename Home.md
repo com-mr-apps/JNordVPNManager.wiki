@@ -60,5 +60,4 @@ The default directories for local application data are:
 ## Known Problems / Issues
 * Issues can be reported [here (GitHub Issues)](https://github.com/com-mr-apps/JNordVPNManager/issues)
 * First launch of the application needs additional time for initialization and downloading the server information from NordVPN. See [Application Setup Tips](https://github.com/com-mr-apps/JNordVPNManager/wiki/Home#application-setup-tips) (on this page) to find a personal balance between performance and data updating for future launches.
-* In rare cases the application hangs caused by synchronization/update of the world map. This issue is under investigation. If the application stops to respond, it must be terminated with the `kill` command.
-* NordVPN and the World Map use different data bases for country names - for some countries a name mapping is required for direct server selection with the mouse pointer in the map. If occurs a problem, please open a issue.
+* NordVPN and the World Map use different data bases for country names - for some countries a name mapping is required for direct server selection with the mouse pointer in the map. If occurs a problem, please open a issue that the name mapping can be corrected in the next release.
