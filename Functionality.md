@@ -22,7 +22,7 @@
 ||register|||||Registers a new user account|
 ||set|||||_Sets a configuration option_|
 |||autoconnect|x|x||Enables or disables auto-connect|
-|||tplite|x|x|x|Enables or disables ThreatProtectionLite|
+|||protection|x|x|x|Enables or disables ThreatProtectionLite|
 |||defaults|x|x||Restores settings to their default values|
 |||dns|x|x||Sets custom DNS servers|
 |||firewall|x|x||Enables or disables use of the firewall|
@@ -33,12 +33,9 @@
 |||killswitch|x|x|x|Enables or disables Kill Switch|
 |||notify|x|x||Enables or disables notifications|
 |||tray|x|x||Enables or disables the NordVPN icon in the system tray|
-|||obfuscate|x|x|x|Enables or disables obfuscation|
-|||protocol|x|x|x|Sets the protocol|
-|||technology|x|x|x|Sets the technology|
+|||protocol|x|x|x|Sets the technology_protocol|
 |||meshnet|x|x||Enables or disables Meshnet on this device|
 |||lan-discovery|x|x||Access printers, TVs, and other devices on your local network|
-|||virtual-location|x|x|x|Enables or disables access to virtual locations|
 ||settings||x|x||Shows current settings|
 ||status||x|x||Shows connection status|
 ||[allowlist](https://github.com/com-mr-apps/JNordVPNManager/wiki/Allow-List--%E2%80%90-Whitelist)|||x||Adds or removes an option from the allowlist|
@@ -57,7 +54,7 @@
 ||Double VPN||x|x||Command `nordvpn connect –group Double_VPN [server]`)|
 ||Onion Over VPN||x|x||Command `nordvpn connect –group Onion_Over_VPN [server]`)|
 ||Dedicated IP||x|x||Command `nordvpn connect –group Dedicated_IP [server]`)|
-||Obfuscated Servers||x|x||Command `nordvpn connect [server]`) (Setting Obfuscated must be enabled!)|
+||Obfuscated Servers||x|x||Command `nordvpn connect -group Obfuscated [server]`) (Setting Obfuscated must be enabled!)|
 ||||||||
 |GUI Server Tree List||||||_Display a list of (filtered) servers_|
 ||Filter|||||_Define Filter for Servers in Tree List/World Map_|
