@@ -4,7 +4,7 @@
 ||version||x|x||Shows the nordvpnd daemon version|
 ||--version||x|x||Shows the nordvpn command version|
 ||account||x|x||Shows account information|
-||connect||x|x||Connects you to VPN|
+||connect||x|x||_Connects you to VPN_|
 |||Quick Connect|x|x|x|Connects you to the nearest VPN Server|
 |||Connect to city|x|x||Connects you to a city|
 |||Connect to country|x|x||Connects you to country|
@@ -20,7 +20,7 @@
 ||logout||x|x||Logs you out|
 ||rate|||||Rates your last connection quality (1-5)|
 ||register|||||Registers a new user account|
-||set|||||Sets a configuration option|
+||set|||||_Sets a configuration option_|
 |||autoconnect|x|x||Enables or disables auto-connect|
 |||tplite|x|x|x|Enables or disables ThreatProtectionLite|
 |||defaults|x|x||Restores settings to their default values|
